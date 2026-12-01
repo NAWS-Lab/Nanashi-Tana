@@ -1,7 +1,7 @@
 # 🇲🇬 Nanashi-Tana | Laboratoire NAWS
 
 **Laboratoire NAWS - On construit NanashiOS à Tana.**
-*Antananarivo, Madagascar - Par des Malgaches, pour des Malgaches.*
+*Antananarivo, Madagascar *
 
 ---
 
